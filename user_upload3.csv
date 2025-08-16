@@ -1,0 +1,6 @@
+Product_ID,Product_Name,Category,Monthly_Sales,Time,Price ($),Stock_Level,Promotion
+20,Food Steamer,Home Appliances,26,2025-07,59,40,Yes
+21,Dehydrator,Home Appliances,41,2025-07,99,45,No
+22,Pasta Maker,Home Appliances,32,2025-07,79,35,Yes
+23,Yogurt Maker,Home Appliances,38,2025-07,49,50,No
+24,Electric Skillet,Home Appliances,34,2025-07,69,28,Yes
